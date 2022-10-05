@@ -3,35 +3,27 @@
 [Layout 1](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html)
 
 <br>
-
 [Layout 2](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html)
 
 <br>
-
 [Layout 3](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html)
 
 <br>
-
 [Layout 4](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html)
 
 <br>
-
 [Layout 5](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-5.html)
 
 <br>
-
 [Layout 6](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html)
 
 <br>
-
 [Layout 7](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-7.html)
 
 <br>
-
 [Layout 8](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-8.html)
 
 <br>
-
 [Layout 9](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html)
 
 <h2> Advanced Layouts </h2>

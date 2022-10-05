@@ -11,4 +11,5 @@
 [Layout 9](https://sannevanseeventer.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html)
 
 <h2> Advanced Layouts </h2>
-[Layout 1](https://sannevanseeventer.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html)
+
+[Layout](https://sannevanseeventer.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html)
